@@ -1,20 +1,20 @@
 {
   "latest": {
-    "date": "2026-11-27",
-    "last_fav_ivc": "2026-11-27",
+    "date": "2026-11-30",
+    "last_fav_ivc": "2026-11-30",
     "last_fav_vix": "2025-04-23",
     "last_fav_ps": "2025-04-11",
-    "last_fav_sqi": "2026-11-27",
-    "ivc_pct": 95.42713567839196,
+    "last_fav_sqi": "2026-11-30",
+    "ivc_pct": 95.42943244600703,
     "regime_ivc": "FAVORABLE",
-    "vix_pct": 76.03015075376885,
+    "vix_pct": 71.22049221496735,
     "regime_vix": "NEUTRAL",
-    "ps_pct": 72.57646448937273,
+    "ps_pct": 70.81389320891654,
     "regime_ps": "NEUTRAL",
-    "sqi_pct": 83.76934673366833,
+    "sqi_pct": 81.42993470617779,
     "regime_sqi": "FAVORABLE",
-    "vix_raw": 0.1966504322617694,
-    "ivc_raw": 0.024024277379285863
+    "vix_raw": 0.1800246834078293,
+    "ivc_raw": 0.022646205494133265
   },
   "series": [
     {
@@ -15703,6 +15703,14 @@
       "vix": 76.03,
       "ps": 72.58,
       "sqi": 83.77,
+      "spx": 7235.42
+    },
+    {
+      "t": "2026-11-30",
+      "ivc": 95.43,
+      "vix": 71.22,
+      "ps": 70.81,
+      "sqi": 81.43,
       "spx": null
     }
   ],
@@ -15722,8 +15730,8 @@
     "n_days": 1226,
     "date_min": "2019-02-14",
     "date_max": "2025-10-01",
-    "chart_date_max": "2026-11-27",
-    "chart_n_days": 1961
+    "chart_date_max": "2026-11-30",
+    "chart_n_days": 1962
   },
   "baseline": {
     "n_trades": 1633,
